@@ -68,8 +68,8 @@
 
 | Time | Batch | Hash | Summary | Δ | Files |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| `2026-06-05 00:10` | `6.1910` | [`8a5ff5a`](https://github.com/Lfan-ke/DatenLord/commit/8a5ff5af29f42b695c8db1d77d16056a2630ba60) | next: i'll learning and practice of... | `+0/−0` | `+0/$0/−0` |
-| `2026-06-05 00:07` | `6.1910` | [`c353a1e`](https://github.com/Lfan-ke/DatenLord/commit/c353a1eeb89058edfa904cc40e37ac1b7a904940) | update: fixed errors at each notes,... | `+3.0k/−178` | `+94/$24/−0` |
+| `2026-06-05 13:59` | `6.1910` | [`b4a9559`](https://github.com/Lfan-ke/DatenLord/commit/b4a95599f53c78cb85bb18c361adc737bb9c1f22) | **✅ completed: all done.** | `+0/−0` | `+0/$0/−0` |
+| `2026-06-05 13:58` | `6.1910` | [`f64e107`](https://github.com/Lfan-ke/DatenLord/commit/f64e10759cf9dde80ce98b326fb92e1d91b177ab) | readed: all notes and execs. | `+0/−1` | `+0/$1/−0` |
 
 <!-- more --><br/>
 
@@ -81,6 +81,9 @@
 
 | Time | Batch | Hash | Summary | Δ | Files |
 | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2026-06-05 00:22` | `6.1910` | [`c181930`](https://github.com/Lfan-ke/DatenLord/commit/c181930468ff215a05b0378bf079b6296d2407e5) | next: some goal of additional expla... | `+2/−4` | `+0/$1/−0` |
+| `2026-06-05 00:10` | `6.1910` | [`8a5ff5a`](https://github.com/Lfan-ke/DatenLord/commit/8a5ff5af29f42b695c8db1d77d16056a2630ba60) | next: i'll learning and practice of... | `+0/−0` | `+0/$0/−0` |
+| `2026-06-05 00:07` | `6.1910` | [`c353a1e`](https://github.com/Lfan-ke/DatenLord/commit/c353a1eeb89058edfa904cc40e37ac1b7a904940) | update: fixed errors at each notes,... | `+3.0k/−178` | `+94/$24/−0` |
 | `2026-06-03 19:54` | `6.1910` | [`5c8d847`](https://github.com/Lfan-ke/DatenLord/commit/5c8d847c64c016974b9c1f95b70a34e0ecf7b5f6) | update: fixed error on notes and fo... | `+998/−749` | `+21/$34/−7` |
 | `2026-06-03 10:13` | `6.1910` | [`9aed25c`](https://github.com/Lfan-ke/DatenLord/commit/9aed25cf5f0a597789ffc0a9edf614f9c56b5cc7) | notes: add some notes of mcd etc... | `+1.2k/−4` | `+16/$7/−0` |
 | `2026-05-30 01:26` | `6.1910` | [`7732208`](https://github.com/Lfan-ke/DatenLord/commit/77322086c64b59f9a781adb680b955e10f3a66af) | notes: lec 11 interop c / interfaci... | `+316/−0` | `+3/$2/−0` |
